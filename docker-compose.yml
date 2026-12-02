@@ -48,7 +48,7 @@ services:
       - ${OWNCLOUD_STORAGE}:/mnt/data
 
   db:
-    image: mariadb:13.0
+    image: mariadb:13.1
     container_name: owncloud_db
     environment:
       <<: *x-db-environment
